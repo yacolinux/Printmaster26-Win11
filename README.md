@@ -1,5 +1,13 @@
 # Printmaster26-Win11
 
+![Printmaster26-Win11 — Sign / Poster Studio](docs/screenshots/ui_sign.png)
+
+| Menú Principal (CGA) | Estudio de Banners |
+| :---: | :---: |
+| ![Menú Principal](docs/screenshots/ui_menu.png) | ![Banner Studio](docs/screenshots/ui_banner.png) |
+| **Calendarios Mensuales** | **Editor de Gráficos (88×52)** |
+| ![Calendar Studio](docs/screenshots/ui_calendar.png) | ![Graphic Editor](docs/screenshots/ui_editor.png) |
+
 Réplica visual retro de la clásica aplicación **PrintMaster** (Unison World, 1985–1989) compilada y adaptada para **Windows 11 (x86-64)** con **Qt6 (PyQt6)**, exportación a **imágenes PNG** (incluidos banners panorámicos largos) y **documentos PDF**.
 
 ## Ejecución rápida en Windows 11 (sin instalar nada)
